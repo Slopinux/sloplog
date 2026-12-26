@@ -1,6 +1,6 @@
 # sloplog tests
 
-Shared rules, deadlines and quality gates: [TESTING.md](../TESTING.md).
+Shared rules, deadlines and quality gates: [TESTING.md](https://github.com/Slopinux/slopinux/blob/main/docs/TESTING.md).
 
 - `make sloplog-test` (part of `make check`) — `tests/sloplog/test_sloplog.py` runs the program with a
   socket of the test in the place of `sloplogd`'s, and compares every byte that it asks and prints:
