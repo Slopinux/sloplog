@@ -17,7 +17,7 @@ evidence: [STATUS-ARCHIVE.md](https://github.com/Slopinux/slopinux/blob/main/doc
 - **Implemented:** reads the journal from `sloplogd`: `-u`, `-i`, `-n`, and `-f`, which asks only for what is newer; shows the counters of what was lost; escapes everything in a message that could control a terminal or pass for another record
 - **Missing:** output for programs, a time range, structured priorities, independent review
 - **Builds:** ok 2026-12-26 (ELF audit); package `sloplog` with `bin/sloplog`
-- **Tests:** host `sloplog-test` 55 checks PASS 2026-12-26, 5 of them with the kept answers of `sloplogd` (D-266), and `journal-chain-test` with `sloplogd` and `slopinit`'s forwarder; QEMU: `run-test-slopinit`, `run-test-stage6-system`
+- **Tests:** host `sloplog-test` 55 checks PASS 2026-12-26, 5 of them with the kept answers of `sloplogd` (D-266), and the boot test `tests/sloplog/boot.sl` (`make run-tests`) PASS 2026-12-27; in Slopinux/slopinux, with the same sources: `journal-chain-test` with `sloplogd` and `slopinit`'s forwarder, and in QEMU `run-test-slopinit` and `run-test-stage6-system`
 - **Known problems:** a failed connection names `/run/slop/logq.sock` also when `SLOPLOG_SOCKET_DIR` names another directory, which only tests do
 
 ## Known issues
