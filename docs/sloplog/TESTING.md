@@ -15,8 +15,10 @@ Shared rules, deadlines and quality gates: [TESTING.md](https://github.com/Slopi
 
 ## Suites that stay in Slopinux/slopinux
 
-They run it with programs of other components. They take the copy of
-the files there until it is removed, and then the pinned package.
+They run it with programs of other components. Until the images there take the published `sloplog` package,
+they build the copy of these files in that repository, which nobody edits any more. **So no test there sees a
+change that is made here.** Before the release of a changed program, run `journal-chain-test` in a checkout of
+Slopinux/slopinux with `sloplog/` and `tests/sloplog/` from here copied over its own.
 
 | Suite | Needs |
 |---|---|
