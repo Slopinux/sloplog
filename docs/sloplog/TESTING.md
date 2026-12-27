@@ -1,6 +1,6 @@
 # sloplog tests
 
-Shared rules, deadlines and quality gates: [TESTING.md](../TESTING.md).
+Shared rules, deadlines and quality gates: [TESTING.md](https://github.com/Slopinux/slopinux/blob/main/docs/TESTING.md).
 
 - `make sloplog-test` (part of `make check`) — `tests/sloplog/test_sloplog.py` runs the program with a
   socket of the test in the place of `sloplogd`'s, and compares every byte that it asks and prints:
@@ -9,13 +9,14 @@ Shared rules, deadlines and quality gates: [TESTING.md](../TESTING.md).
   characters, line breaks, non-ASCII bytes, no byte and 4096 bytes; the users that are shown; `-f` over
   seven questions, with a restart of `sloplogd`; and twelve answers that are broken, after which it must
   end with an error. Wrong arguments and no `sloplogd` too.
-- In its own repository `make run-tests` boots Slopinux in QEMU and runs `tests/sloplog/boot.sl`: root
-  reads what the script itself printed, also with `-f`, and without `sloplogd` the status is 1. Here
-  `make run-test-sdk` runs it.
+- `make run-tests` boots Slopinux in QEMU and runs `tests/sloplog/boot.sl`: root
+  reads what the script itself printed, also with `-f`, and without `sloplogd` the status is 1. In
+  Slopinux/slopinux `make run-test-sdk` runs it.
 
 ## Suites that stay in Slopinux/slopinux
 
-They run it with programs of other components. After the move they take the pinned package.
+They run it with programs of other components. They take the copy of
+the files there until it is removed, and then the pinned package.
 
 | Suite | Needs |
 |---|---|
